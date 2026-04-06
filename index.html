@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-brand">Irish Faith Bendanillo</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+<!--Homepage-->
+  <section id="home" class="section section-home">
+    <div class="profile-photo-wrapper">
+      <img
+        src="profile.png.png"
+        class="profile-photo"
+      />
+    </div>
+    <h1 class="home-name">Irish Faith Bendanillo  </h1>
+    <p class="home-bio">
+      Hey there, I'm Irish a UX Researcher and Product Designer who
+      loves creating user-centered, meaningful digital experiences.
+      I enjoy turning complex problems into simple, intuitive designs
+      that help people connect with technology more easily.
+    </p>
+  </section>
+<!--About-->
+  <section id="about" class="section section-about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-layout">
+      <div class="about-photo-wrapper">
+        <img
+          src="profile.png.png"
+          class="about-photo"
+        />
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          I'm a student designer passionate about understanding how people interact with technology.
+        </div>
+        <div class="about-card">
+          I started exploring UX because I love solving problems and making digital experiences simple and enjoyable.
+        </div>
+        <div class="about-card">
+          I'm currently developing my skills in user research, UI design, and prototyping using Figma.
+        </div>
+        <div class="about-card">
+          My goal is to continue learning and eventually design solutions that make everyday technology more human-centered.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--My Projects page-->
+  <section id="projects" class="section section-projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-grid">
+      <!--First project-->
+      <div class="project-card">
+        <img
+          src="proj 1.jpeg"
+          alt="Project 1 placeholder"
+          class="project-img"
+        />
+        <div class="project-info">
+          <h3 class="project-name">Project One</h3>
+          <p class="project-desc">UX / Product Checkout Design</p>
+        </div>
+      </div>
+
+      <!--Second project-->
+      <div class="project-card">
+        <img
+          src="proj 2.jpeg"
+          alt="Project 2 placeholder"
+          class="project-img"
+        />
+        <div class="project-info">
+          <h3 class="project-name">Project Two</h3>
+          <p class="project-desc">UI Design Music Player / Figma</p>
+        </div>
+      </div>
+
+      <!--3rd project-->
+      <div class="project-card">
+        <img
+          src="proj 3.png"
+          alt="Project 3 placeholder"
+          class="project-img"
+        />
+        <div class="project-info">
+          <h3 class="project-name">Project Three</h3>
+          <p class="project-desc">Awesometodos notion</p>
+        </div>
+      </div>
+
+      <!---->
+      <div class="project-card">
+        <img
+          src="hulab.jpeg"
+          alt="Project 4 placeholder"
+          class="project-img"
+        />
+        <div class="project-info">
+          <h3 class="project-name">Project Four</h3>
+          <p class="project-desc">Integrative Programming Product/Service Application</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Contct-->
+  <section id="contact" class="section section-contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-form-card">
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your Name"
+          class="form-input"
+          required
+        />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="Enter valid email address"
+          class="form-input"
+          required
+        />
+        <textarea
+          id="message"
+          name="message"
+          placeholder="Your message..."
+          class="form-textarea"
+          rows="4"
+          required
+        ></textarea>
+        <button type="submit" class="btn-submit">Submit</button>
+      </form>
+    </div>
+  </section>
+
+  <!--Footer-->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-identity">
+        <img
+          src="profile.png.png"
+          alt="Irish Faith Bendanillo avatar"
+          class="footer-avatar"
+        />
+        <div>
+          <p class="footer-name">Irish Faith Bendanillo</p>
+          <p class="footer-role">UX Researcher</p>
+          <p class="footer-email">
+            Email me at<br />
+            <a href="mailto:irishfaith122@gmail.com">irishfaith122@gmail.com</a>
+          </p>
+        </div>
+      </div>
+      <div class="footer-socials">
+        <a href="#" class="social-icon" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+          <span>Irish</span>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+          <span>faithyaaaa</span>
+        </a>
+        <a href="tel:09287324273" class="social-icon" aria-label="Phone">
+          <i class="fas fa-phone"></i>
+          <span>0928-732-4273</span>
+        </a>
+      </div>
+      <div class="footer-cta">
+        <h3 class="footer-cta-title">Let's Connect!</h3>
+        <p class="footer-cta-text">
+          I'm eager to bring my user-centered design approach to new projects
+          and discussions. If you're looking for a fresh perspective on a design
+          challenge, want to discuss UX principles, or just want to say hello,
+          send me a message!
+        </p>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Irish Faith Bendanillo. All rights reserved.</p>
+    </div>
+  </footer>
+  <button id="backToTop" aria-label="Back to top" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <!--Ai prompt for responsive and progressive design-->
+  <script>
+    const navToggle = document.getElementById('navToggle');
+    const navLinks  = document.getElementById('navLinks');
+    navToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      navToggle.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        navToggle.classList.remove('active');
+      });
+    });
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 80) current = sec.getAttribute('id');
+      });
+      document.querySelectorAll('.nav-link').forEach(link => {
+        link.classList.toggle('active', link.getAttribute('href') === '#' + current);
+      });
+      const btn = document.getElementById('backToTop');
+      btn.classList.toggle('visible', window.scrollY > 300);
+    });
+    document.getElementById('backToTop').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    function handleSubmit(e) {
+      e.preventDefault();
+      alert('Thank you for your message! I\'ll get back to you soon.');
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
